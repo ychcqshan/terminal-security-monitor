@@ -1,0 +1,61 @@
+spring:
+  application:
+    name: terminal-security-monitor
+  
+  datasource:
+    # 使用H2内存数据库进行测试
+    url: jdbc:h2:mem:testdb;MODE=MySQL;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: 
+  
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+  
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.H2Dialect
+  
+  jackson:
+    default-property-inclusion: non_null
+    time-zone: GMT+8
+    date-format: yyyy-MM-dd HH:mm:ss
+
+server:
+  port: 8080
+  servlet:
+    context-path: /
+
+logging:
+  level:
+    root: INFO
+    com.terminal.monitor: DEBUG
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+  file:
+    name: logs/monitor-backend.log
+
+# Agent配置
+agent:
+  heartbeat-timeout: 300  # 心跳超时时间（秒）
+  registration-required: false  # 是否要求Agent先注册
+
+# 安全基线配置
+baseline:
+  rules-update-interval: 3600  # 规则更新间隔（秒）
+
+# Token认证配置
+auth:
+  # 允许的Token列表，多个Token用逗号分隔
+  # 如果不配置或配置为空，则不进行Token验证（开发环境）
+  # 生产环境建议配置Token
+  # 示例: tokens: token1,token2,token3
+  tokens: ${AUTH_TOKENS:}

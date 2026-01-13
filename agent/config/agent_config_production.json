@@ -1,0 +1,14 @@
+{
+  "agent_id": "production-agent-001",
+  "server_url": "http://9.128.162.235:8080",
+  "collect_interval": 30,
+  "report_interval": 60,
+  "heartbeat_interval": 30,
+  "enable_network_monitor": false,
+  "enable_security_check": true,
+  "enable_data_storage": true,
+  "storage_path": "agent_data.db",
+  "log_level": "INFO",
+  "max_retries": 5,
+  "retry_delay": 10
+}
