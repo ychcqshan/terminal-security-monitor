@@ -1,0 +1,14 @@
+{
+  "agent_id": "test-agent-sandbox",
+  "server_url": "http://localhost:8080",
+  "collect_interval": 30,
+  "report_interval": 60,
+  "heartbeat_interval": 30,
+  "enable_network_monitor": false,
+  "enable_security_check": true,
+  "enable_data_storage": true,
+  "storage_path": "agent_data.db",
+  "log_level": "DEBUG",
+  "max_retries": 3,
+  "retry_delay": 5
+}

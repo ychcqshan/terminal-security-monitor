@@ -1,0 +1,13 @@
+2026-01-13 20:36:44,590 - __main__ - INFO - 模拟后端服务已启动
+2026-01-13 20:36:44,591 - __main__ - INFO - 监听地址: http://localhost:8080
+2026-01-13 20:36:44,591 - __main__ - INFO - API端点:
+2026-01-13 20:36:44,592 - __main__ - INFO -   - GET  /api/health
+2026-01-13 20:36:44,592 - __main__ - INFO -   - GET  /api/terminals
+2026-01-13 20:36:44,592 - __main__ - INFO -   - POST /api/agents/register
+2026-01-13 20:36:44,592 - __main__ - INFO -   - POST /api/agents/heartbeat
+2026-01-13 20:36:44,593 - __main__ - INFO -   - POST /api/agents/processes
+2026-01-13 20:36:44,593 - __main__ - INFO -   - POST /api/agents/ports
+2026-01-13 20:36:44,593 - __main__ - INFO -   - POST /api/agents/packages
+2026-01-13 20:36:44,593 - __main__ - INFO -   - POST /api/agents/baseline
+2026-01-13 20:36:44,594 - __main__ - INFO - 
+按 Ctrl+C 停止服务

@@ -1,0 +1,119 @@
+2026-01-13 19:40:52,642 - __main__ - INFO - 终端安全监控Agent启动中... (ID: test-agent-sandbox)
+2026-01-13 19:40:52,643 - __main__ - INFO - 正在注册Agent到服务器...
+2026-01-13 19:40:52,655 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:8080
+2026-01-13 19:40:52,658 - urllib3.connectionpool - DEBUG - http://localhost:8080 "POST /api/agents/register HTTP/1.1" 200 None
+2026-01-13 19:40:52,659 - __main__ - INFO - Agent注册成功: test-agent-sandbox
+2026-01-13 19:40:52,659 - __main__ - INFO - 开始采集数据...
+2026-01-13 19:40:52,661 - __main__ - INFO - Agent启动完成
+2026-01-13 19:40:52,663 - urllib3.connectionpool - DEBUG - Resetting dropped connection: localhost
+2026-01-13 19:40:52,665 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (2): localhost:8080
+2026-01-13 19:40:52,668 - urllib3.connectionpool - DEBUG - http://localhost:8080 "POST /api/agents/test-agent-sandbox/data HTTP/1.1" 404 None
+2026-01-13 19:40:52,669 - __main__ - WARNING - 数据上报失败, 5秒后重试...
+2026-01-13 19:40:52,669 - urllib3.connectionpool - DEBUG - http://localhost:8080 "POST /api/agents/test-agent-sandbox/heartbeat HTTP/1.1" 404 None
+2026-01-13 19:40:52,671 - __main__ - WARNING - 心跳失败
+2026-01-13 19:40:52,680 - __main__ - WARNING - 发现6个可疑端口
+2026-01-13 19:40:52,737 - __main__ - INFO - 数据采集完成
+2026-01-13 19:40:52,738 - __main__ - INFO - 开始安全基线检查...
+2026-01-13 19:40:54,104 - __main__ - INFO - 安全基线检查完成: 0个失败, 15个警告
+2026-01-13 19:40:54,119 - __main__ - INFO - 数据保存成功
+2026-01-13 19:40:57,671 - urllib3.connectionpool - DEBUG - Resetting dropped connection: localhost
+2026-01-13 19:40:57,674 - urllib3.connectionpool - DEBUG - http://localhost:8080 "POST /api/agents/test-agent-sandbox/data HTTP/1.1" 404 None
+2026-01-13 19:40:57,678 - __main__ - WARNING - 数据上报失败, 5秒后重试...
+2026-01-13 19:41:02,681 - urllib3.connectionpool - DEBUG - Resetting dropped connection: localhost
+2026-01-13 19:41:02,685 - urllib3.connectionpool - DEBUG - http://localhost:8080 "POST /api/agents/test-agent-sandbox/data HTTP/1.1" 404 None
+2026-01-13 19:41:02,687 - __main__ - ERROR - 数据上报失败，已达最大重试次数(3)
+2026-01-13 19:41:22,672 - urllib3.connectionpool - DEBUG - Resetting dropped connection: localhost
+2026-01-13 19:41:22,679 - urllib3.connectionpool - DEBUG - http://localhost:8080 "POST /api/agents/test-agent-sandbox/heartbeat HTTP/1.1" 404 None
+2026-01-13 19:41:22,680 - __main__ - WARNING - 心跳失败
+2026-01-13 19:41:24,163 - __main__ - INFO - 开始采集数据...
+2026-01-13 19:41:24,177 - __main__ - WARNING - 发现6个可疑端口
+2026-01-13 19:41:24,237 - __main__ - INFO - 数据采集完成
+2026-01-13 19:41:24,238 - __main__ - INFO - 开始安全基线检查...
+2026-01-13 19:41:26,036 - __main__ - INFO - 安全基线检查完成: 0个失败, 14个警告
+2026-01-13 19:41:26,054 - __main__ - INFO - 数据保存成功
+2026-01-13 19:41:52,347 - __main__ - INFO - 收到信号 15, 正在停止Agent...
+2026-01-13 19:41:52,348 - __main__ - INFO - 正在停止Agent...
+2026-01-13 19:41:52,350 - __main__ - INFO - Agent已停止
+2026-01-13 19:42:43,253 - __main__ - INFO - 终端安全监控Agent启动中... (ID: test-agent-sandbox)
+2026-01-13 19:42:43,253 - __main__ - INFO - 正在注册Agent到服务器...
+2026-01-13 19:42:43,263 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:8080
+2026-01-13 19:42:43,269 - urllib3.connectionpool - DEBUG - http://localhost:8080 "POST /api/agents/register HTTP/1.1" 200 None
+2026-01-13 19:42:43,271 - __main__ - INFO - Agent注册成功: test-agent-sandbox
+2026-01-13 19:42:43,271 - __main__ - INFO - 开始采集数据...
+2026-01-13 19:42:43,273 - __main__ - INFO - Agent启动完成
+2026-01-13 19:42:43,277 - urllib3.connectionpool - DEBUG - Resetting dropped connection: localhost
+2026-01-13 19:42:43,279 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (2): localhost:8080
+2026-01-13 19:42:43,283 - urllib3.connectionpool - DEBUG - http://localhost:8080 "POST /api/agents/test-agent-sandbox/data HTTP/1.1" 200 None
+2026-01-13 19:42:43,285 - urllib3.connectionpool - DEBUG - http://localhost:8080 "POST /api/agents/test-agent-sandbox/heartbeat HTTP/1.1" 200 None
+2026-01-13 19:42:43,285 - __main__ - INFO - 数据上报成功
+2026-01-13 19:42:43,286 - __main__ - DEBUG - 心跳成功
+2026-01-13 19:42:43,297 - __main__ - WARNING - 发现6个可疑端口
+2026-01-13 19:42:43,355 - __main__ - INFO - 数据采集完成
+2026-01-13 19:42:43,356 - __main__ - INFO - 开始安全基线检查...
+2026-01-13 19:42:44,697 - __main__ - INFO - 安全基线检查完成: 0个失败, 15个警告
+2026-01-13 19:42:44,711 - __main__ - INFO - 数据保存成功
+2026-01-13 19:43:13,289 - urllib3.connectionpool - DEBUG - Resetting dropped connection: localhost
+2026-01-13 19:43:13,295 - urllib3.connectionpool - DEBUG - http://localhost:8080 "POST /api/agents/test-agent-sandbox/heartbeat HTTP/1.1" 200 None
+2026-01-13 19:43:13,296 - __main__ - DEBUG - 心跳成功
+2026-01-13 19:43:14,751 - __main__ - INFO - 开始采集数据...
+2026-01-13 19:43:14,767 - __main__ - WARNING - 发现6个可疑端口
+2026-01-13 19:43:14,830 - __main__ - INFO - 数据采集完成
+2026-01-13 19:43:14,831 - __main__ - INFO - 开始安全基线检查...
+2026-01-13 19:43:16,081 - __main__ - INFO - 安全基线检查完成: 0个失败, 15个警告
+2026-01-13 19:43:16,101 - __main__ - INFO - 数据保存成功
+2026-01-13 19:43:28,015 - __main__ - INFO - 收到信号 15, 正在停止Agent...
+2026-01-13 19:43:28,017 - __main__ - INFO - 正在停止Agent...
+2026-01-13 19:43:28,019 - __main__ - INFO - Agent已停止
+2026-01-13 19:44:04,494 - __main__ - INFO - 终端安全监控Agent启动中... (ID: test-agent-sandbox)
+2026-01-13 19:44:04,494 - __main__ - INFO - 正在注册Agent到服务器...
+2026-01-13 19:44:04,504 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:8080
+2026-01-13 19:44:04,509 - urllib3.connectionpool - DEBUG - http://localhost:8080 "POST /api/agents/register HTTP/1.1" 200 None
+2026-01-13 19:44:04,511 - __main__ - INFO - Agent注册成功: test-agent-sandbox
+2026-01-13 19:44:04,511 - __main__ - INFO - 开始采集数据...
+2026-01-13 19:44:04,513 - __main__ - INFO - Agent启动完成
+2026-01-13 19:44:04,517 - urllib3.connectionpool - DEBUG - Resetting dropped connection: localhost
+2026-01-13 19:44:04,520 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (2): localhost:8080
+2026-01-13 19:44:04,523 - urllib3.connectionpool - DEBUG - http://localhost:8080 "POST /api/agents/test-agent-sandbox/data HTTP/1.1" 200 None
+2026-01-13 19:44:04,525 - urllib3.connectionpool - DEBUG - http://localhost:8080 "POST /api/agents/test-agent-sandbox/heartbeat HTTP/1.1" 200 None
+2026-01-13 19:44:04,527 - __main__ - DEBUG - 心跳成功
+2026-01-13 19:44:04,527 - __main__ - INFO - 数据上报成功
+2026-01-13 19:44:04,537 - __main__ - WARNING - 发现6个可疑端口
+2026-01-13 19:44:04,596 - __main__ - INFO - 数据采集完成
+2026-01-13 19:44:04,597 - __main__ - INFO - 开始安全基线检查...
+2026-01-13 19:44:06,102 - __main__ - INFO - 安全基线检查完成: 0个失败, 15个警告
+2026-01-13 19:44:06,120 - __main__ - INFO - 数据保存成功
+2026-01-13 19:44:34,529 - urllib3.connectionpool - DEBUG - Resetting dropped connection: localhost
+2026-01-13 19:44:34,533 - urllib3.connectionpool - DEBUG - http://localhost:8080 "POST /api/agents/test-agent-sandbox/heartbeat HTTP/1.1" 200 None
+2026-01-13 19:44:34,534 - __main__ - DEBUG - 心跳成功
+2026-01-13 19:44:36,167 - __main__ - INFO - 开始采集数据...
+2026-01-13 19:44:36,181 - __main__ - WARNING - 发现6个可疑端口
+2026-01-13 19:44:36,239 - __main__ - INFO - 数据采集完成
+2026-01-13 19:44:36,240 - __main__ - INFO - 开始安全基线检查...
+2026-01-13 19:44:37,519 - __main__ - INFO - 安全基线检查完成: 0个失败, 14个警告
+2026-01-13 19:44:37,537 - __main__ - INFO - 数据保存成功
+2026-01-13 19:44:49,245 - __main__ - INFO - 收到信号 15, 正在停止Agent...
+2026-01-13 19:44:49,246 - __main__ - INFO - 正在停止Agent...
+2026-01-13 19:44:49,248 - __main__ - INFO - Agent已停止
+2026-01-13 19:45:30,686 - __main__ - INFO - 终端安全监控Agent启动中... (ID: test-agent-sandbox)
+2026-01-13 19:45:30,686 - __main__ - INFO - 正在注册Agent到服务器...
+2026-01-13 19:45:30,695 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:8080
+2026-01-13 19:45:30,698 - __main__ - ERROR - Agent注册失败
+2026-01-13 19:45:30,699 - __main__ - WARNING - Agent注册失败，继续运行...
+2026-01-13 19:45:30,700 - __main__ - INFO - 开始采集数据...
+2026-01-13 19:45:30,702 - __main__ - INFO - Agent启动完成
+2026-01-13 19:45:30,707 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (2): localhost:8080
+2026-01-13 19:45:30,707 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (3): localhost:8080
+2026-01-13 19:45:30,711 - __main__ - WARNING - 数据上报失败, 5秒后重试...
+2026-01-13 19:45:30,719 - __main__ - WARNING - 心跳失败
+2026-01-13 19:45:30,734 - __main__ - WARNING - 发现4个可疑端口
+2026-01-13 19:45:30,800 - __main__ - INFO - 数据采集完成
+2026-01-13 19:45:30,801 - __main__ - INFO - 开始安全基线检查...
+2026-01-13 19:45:32,069 - __main__ - INFO - 安全基线检查完成: 0个失败, 12个警告
+2026-01-13 19:45:32,083 - __main__ - INFO - 数据保存成功
+2026-01-13 19:45:35,722 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (4): localhost:8080
+2026-01-13 19:45:35,725 - __main__ - WARNING - 数据上报失败, 5秒后重试...
+2026-01-13 19:45:40,727 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (5): localhost:8080
+2026-01-13 19:45:40,730 - __main__ - ERROR - 数据上报失败，已达最大重试次数(3)
+2026-01-13 19:46:00,428 - __main__ - INFO - 收到信号 15, 正在停止Agent...
+2026-01-13 19:46:00,429 - __main__ - INFO - 正在停止Agent...
+2026-01-13 19:46:00,431 - __main__ - INFO - Agent已停止
